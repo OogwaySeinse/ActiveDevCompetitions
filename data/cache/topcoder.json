@@ -8,21 +8,20 @@
     "typeId": "929bc408-9cf2-4b3e-ba71-adfbf693046c",
     "trackId": "c0f5d461-8219-4c14-878a-c3a3f356466d",
     "timelineTemplateId": "6969125a-a12f-4b89-8de6-e66b0056f36b",
-    "numOfRegistrants": 86,
-    "numOfSubmissions": 50,
+    "numOfRegistrants": 87,
+    "numOfSubmissions": 52,
     "numOfCheckpointSubmissions": 0,
     "currentPhaseNames": [
-      "Registration",
-      "Submission"
+      "Review"
     ],
     "wiproAllowed": false,
     "funChallenge": true,
     "tags": [],
     "groups": [],
     "submissionStartDate": "2026-11-25T06:00:03.235Z",
-    "submissionEndDate": "2026-12-02T06:00:03.235Z",
+    "submissionEndDate": "2026-12-02T06:00:22.133Z",
     "registrationStartDate": "2026-11-25T06:00:02.136Z",
-    "registrationEndDate": "2026-12-02T06:00:02.136Z",
+    "registrationEndDate": "2026-12-02T06:00:02.398Z",
     "startDate": "2026-11-25T06:00:02.136Z",
     "endDate": "2026-12-03T06:00:03.235Z",
     "status": "ACTIVE",
@@ -53,11 +52,12 @@
         "phaseId": "a93544bc-c165-4af4-b55e-18f3593b457a",
         "name": "Registration",
         "description": "Registration Phase",
-        "isOpen": true,
+        "isOpen": false,
         "duration": 604800,
         "scheduledStartDate": "2026-11-25T06:00:02.136Z",
         "scheduledEndDate": "2026-12-02T06:00:02.136Z",
         "actualStartDate": "2026-11-25T06:00:02.136Z",
+        "actualEndDate": "2026-12-02T06:00:02.398Z",
         "constraints": []
       },
       {
@@ -65,11 +65,12 @@
         "phaseId": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
         "name": "Submission",
         "description": "Submission Phase",
-        "isOpen": true,
+        "isOpen": false,
         "duration": 604800,
         "scheduledStartDate": "2026-11-25T06:00:03.235Z",
         "scheduledEndDate": "2026-12-02T06:00:03.235Z",
         "actualStartDate": "2026-11-25T06:00:03.235Z",
+        "actualEndDate": "2026-12-02T06:00:22.133Z",
         "constraints": []
       },
       {
@@ -77,11 +78,12 @@
         "phaseId": "aa5a3f78-79e0-4bf7-93ff-b11e8f5b398b",
         "name": "Review",
         "description": "Review Phase",
-        "isOpen": false,
+        "isOpen": true,
         "predecessor": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
         "duration": 86400,
-        "scheduledStartDate": "2026-12-02T06:00:03.235Z",
-        "scheduledEndDate": "2026-12-03T06:00:03.235Z",
+        "scheduledStartDate": "2026-12-02T06:00:38.276Z",
+        "scheduledEndDate": "2026-12-03T06:00:38.276Z",
+        "actualStartDate": "2026-12-02T06:00:38.276Z",
         "constraints": []
       }
     ],
@@ -257,6 +259,8 @@
       "name": "Marathon Match"
     },
     "numOfPosts": 0,
+    "totalSubmissions": 609,
+    "numOfSubmitters": 52,
     "legacy": {
       "reviewType": "INTERNAL",
       "confidentialityType": "public",
@@ -271,20 +275,21 @@
       "isAssigned": false
     },
     "created": "2026-11-23T09:59:51.709Z",
-    "updated": "2026-11-26T02:21:27.250Z",
+    "updated": "2026-12-02T06:00:38.285Z",
     "overview": {
       "totalPrizes": 0
     },
     "currentPhase": {
-      "id": "e2337021-a594-4e25-9ae0-5cf1c8a5da6a",
-      "phaseId": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
-      "name": "Submission",
-      "description": "Submission Phase",
+      "id": "b3188208-8871-439b-a85d-bcb1cd143e0a",
+      "phaseId": "aa5a3f78-79e0-4bf7-93ff-b11e8f5b398b",
+      "name": "Review",
+      "description": "Review Phase",
       "isOpen": true,
-      "duration": 604800,
-      "scheduledStartDate": "2026-11-25T06:00:03.235Z",
-      "scheduledEndDate": "2026-12-02T06:00:03.235Z",
-      "actualStartDate": "2026-11-25T06:00:03.235Z",
+      "predecessor": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
+      "duration": 86400,
+      "scheduledStartDate": "2026-12-02T06:00:38.276Z",
+      "scheduledEndDate": "2026-12-03T06:00:38.276Z",
+      "actualStartDate": "2026-12-02T06:00:38.276Z",
       "constraints": []
     },
     "stalled": false
