@@ -1,1 +1,409 @@
-[]
+[
+  {
+    "id": "8480b53d-31a3-4931-a282-430c1b31de10",
+    "name": "Satellite Change  Detection Assistant",
+    "description": "# Challenge Overview \n\nPublic satellite archives contain years of imagery for most locations, but answering “What changed here, and when?” still requires specialist work. Competitors must build a working assistant that accepts coordinates or geometry plus a natural-language question, retrieves relevant public observations, performs reproducible geospatial analysis and returns a traceable answer. \n\n**Evidence-first rule** \n\nA language model may interpret intent, select tools and explain findings. Every number, date, classification and change statement must be produced or supported by the analytical pipeline and linked to source observations. \n\n \n**Representative questions** \n\n* Was a river barrier, dam or weir removed at this location? \n* Which river reaches are connected upstream and downstream of the structure? \n* How did water extent or water-level proxies change before and after removal? \n* Was observed flood extent larger after the barrier removal at coordinates X,Y since 2019? \n* Is the listed structure still present, and when did it disappear? \n* How much has water area, vegetation, burned area or built-up area changed? \n* Is there insufficient evidence to answer reliably? \n\n# Challenge Objective \n\nCreate a reproducible proof of concept that can: \n\n* Operate on previously unseen, reasonable locations and historical periods without predefined site-specific logic. \n* Accept a point, polygon, coordinate string, GeoJSON, WKT or site identifier. \n* Discover suitable public imagery and supporting geospatial records. \n* Identify connected rivers and upstream/downstream zones near a barrier, dam or weir. \n* Measure change using documented indicators, uncertainty and comparable periods. \n* Answer in plain language with imagery, source identifiers, dates, values, units and caveats. \n* Return structured results through a REST API and a minimal web viewer. \n\n# Required Functional Scope \n\n## Location and zone creation \n\n* Resolve supported coordinate and geometry formats. \n* Create a configurable point buffer, supplied polygon, comparison ring and named zones. \n* Return the final geometry used. \n\n## Imagery retrieval \n\n* Search Sentinel-2, Sentinel-1, Landsat and relevant supporting sources. \n* Filter clouds, shadows, snow and unusable observations. \n* Match seasons and relevant hydrological conditions. \n\n## Change measurement \n\n* Calculate before, after, difference, uncertainty and scene count. \n* Generate change rasters, polygons and visual chips. \n\n## Presence and timing \n\n* Classify objects as Present, Absent or Uncertain. \n* Bracket appearance or disappearance using supported observations. \n\n## Natural-language answering \n\n* Map questions to supported analyses. \n* Use computed values, evidence and explicit caveats. \n* Decline unsupported causal or resolution-inappropriate requests. \n \n\n| Indicator | Minimum Method  | Output  |\n|-------- | -------- | -------- |\n| Water area      | MNDWI or validated equivalent       | Hectares      |\n| Flood extent      | Sentinel-1 classification minus permanent water       | Hectares      |\n| Vegetation      | NDVI       | Index and/or hectares      |\n| Bare or built-up      | NDBI or validated equivalent       | Hectares      |\n| Burned area      | dNBR       | Hectares      |\n| Turbidity / chlorophyll      | NDTI / NDCI or validated equivalent       | Index     |\n\n \n \n\n# River Barrier, Dam and Weir Removal Requirements \n\nThis use case is mandatory and must be tested at multiple locations, with explicit coverage in Europe. \n\n* Assess removal of a known or suspected river barrier, dam or weir near supplied coordinates. \n* Identify the most plausible connected upstream and downstream river reaches using hydrography, terrain and map context. \n* Compare pre-removal and post-removal water extent, water-level proxies, channel connectivity and flood extent. \n* Support open questions where the user supplies only coordinates and a period such as “since 2020.” \n* Use authoritative removal records, map history or reviewed imagery when available, while keeping imagery-derived measurements independently traceable. \n* Separate observed association from causation. A larger flood extent after removal does not by itself prove that removal caused flooding. \n* Return Uncertain and needs_review when removal timing, river connectivity or hydrological impact cannot be resolved reliably. \n\n**Mandatory question pattern: ** \n\nGiven coordinates X,Y and a period beginning in 2019 or 2020: determine whether a barrier, dam or weir was removed; identify connected river reaches; compare before/after water extent or level proxies; and assess whether observed flood extent changed. Report evidence and uncertainty, not unsupported causation. \n\n \n\n# Inputs and Location Handling \n\n\n| Field  | Required  | Description  |\n|-------- | -------- | -------- |\n| location / site_id      | One required       | Coordinates, GeoJSON, WKT or manifest ID      |\n| question      | Yes      | Natural-language request      |\n| period_before / period_after      | No      | Explicit or inferred reasonable periods      |\n\n**Extended Parameters (Site Creation & Natural-Language Extraction)**\n\nBecause the starter pack's question/ask schema enforces strict field validation and omits extended parameters (radius_m [50–5,000 m; default 500 m], event_date, zones, indicators, and language [English default]), solutions must handle them as follows:\n\n* Accept radius_m and named zones during site registration (POST /sites).\n* Infer event_date, target indicators, radius_m overrides, and language directly from the natural-language question string in POST /ask without requiring extra top-level JSON keys that fail strict schema validation.\n\n\n\n**Unknown-site operation** \n\nThe system must work when a site and period were not present in the released benchmark. The request may contain only coordinates, a question and a phrase such as “since 2020.” \n\n \n\n# Data Sources and Processing \n\n\n| Source  | Use  | \n|-------- | -------- | \n| Sentinel-2 L2A      | Optical water, vegetation, bare ground and water quality       |\n| Sentinel-1 GRD/RTC      | Cloud-independent water and flood analysis       |\n| Landsat 5-9      | Long-term optical archive       |\n| Copernicus DEM / EU-Hydro      | Terrain and connected-river analysis       |\n| OpenStreetMap and history      | Barrier, river and feature context       |\n| National barrier/removal inventories      | Removal timing support       |\n| Aerial imagery / OpenAerialMap / Mapillary      | Small-object supporting evidence       |\n| ERA5 / GloFAS / gauge records      | Rainfall and river-flow context       |\n\n \n\n* Use Python 3.11 or later and open-source geospatial libraries. \n* Run with docker compose up on 4 vCPU and 16 GB RAM without a GPU. \n* Complete a cold two-period question within 3 minutes and a cached result within 15 seconds. \n* Read credentials from environment variables. \n* Document sources, licences, attribution, formulas, thresholds and known failure cases. \n\n# Generalization Requirements \n\n* No hard-coded answers, location-specific branches or fixed period frames. \n* The same pipeline must handle unseen coordinates and reasonable periods supported by available public data. \n* At least 50% of private-test questions will use locations not present in released development examples. \n* Private tests may vary coordinate format, radius, period wording, season, barrier type and data source availability. \n* A location-specific cache may improve performance but must not substitute for retrieval and analysis. \n* The solution must explain when data availability, sensor resolution or elapsed time makes a request unreasonable. \n\n# Evidence and Responsible AI \n\n\n\n| The model may  | The model must not  | \n|-------- | -------- | \n| Interpret intent      | Invent measurements      | \n| Select tools and indicators      | Fabricate dates or scene IDs      | \n| Plan analysis     | Claim presence without evidence      | \n| Explain computed results      | Assert causation from temporal association       | \n| Describe uncertainty      | Hide conflicting or missing evidence       | \n\n\nSet needs_review for low confidence, too few valid scenes, unresolved river connectivity, objects below resolution, conflicting sources, unmatched hydrological conditions or insufficient support for a claimed removal date. \n\n# Outputs, API and Web Viewer \n\n* **Authoritative Schemas:** All JSON outputs must conform strictly to the starter pack's answer and evidence schemas.\n* **Structured JSON Answer:** Contains geometry, analysis_type, values, units, uncertainty, confidence, caveats, evidence and needs_review per the starter pack schema (include question text and evaluated periods inside the narrative/metadata fields without violating strict schema validation).\n* **River-Removal Fields:** Populate barrier_status using the exact enum values defined in the starter pack schema, alongside removal window, connected reach geometries, upstream/downstream measurements and flood comparison.\n* **Evidence Records:** Must include all required fields enforced by the starter pack evidence schema (provider, collection, scene/item ID, capture date), plus bands, role, licence and attribution in the metadata/documentation.\n* **Spatial & Visual Artifacts:** Cloud-Optimized GeoTIFF change layers, GeoJSON polygons and before/after PNG chips.\n* **Minimum Endpoints:** POST /sites, GET /sites/{id}/indicators, POST /ask and GET /sites/{id}/evidence.\n* **Web Viewer:** A map viewer with site entry, before/after comparison, indicator display, evidence inspection and question answering.\n\n\n# Challenge Data Plan \n\nThe challenge team will provide a versioned question-and-evidence benchmark rather than bulk raw imagery. \n\n| Split | Starter Pack (Launch | Full Benchmark Target | Ground Truth | Purpose |\n|-------- | -------- | -------- | -------- | -------- |\n| Development      | 2 sites (3 questions)      | 25 sites (60–75 questions)     | Shared     | Build and calibrate      |\n| Public validation      | 0 sites (synthetic)      | 10 sites (20–30 questions)     | Withheld     | Check generalization     |\n| Private test      | —       | 100-120      | 40–50 sites (100–120 questions)      | Final scoring      |\n\n \n\n## Mandatory European river-removal coverage \n\n* At least 4 development, 2 public-validation and 6 private-test locations involving river barrier, dam or weir removal. \n* Cases across at least three European countries, regions or river basins, with varied barrier types, river sizes, imagery conditions and removal years. \n* Seasonally comparable before/after observations and, where possible, at least three usable scenes per period. \n* Connected upstream and downstream geometries based on EU-Hydro, Copernicus DEM, OpenStreetMap or suitable national hydrography. \n* Reference removal timing from authoritative inventories, project records or reviewed imagery. \n* Questions on removal status, timing, river connectivity, water extent or level proxies and flood extent. \n* Negative and uncertain controls where no removal occurred, evidence is insufficient or causation cannot be established. \n\n## Benchmark composition \n\n\n\n| Category  | Minimum Coverage | \n|-------- | -------- | \n| River barrier, dam or weir removal      | 12 total locations across splits; primarily Europe       | \n| Structure appearance/removal      | Positive and unchanged controls       | \n| Water expansion/contraction      | MNDWI and area questions       | \n| Flood events      | Sentinel-1 and permanent-water exclusion       | \n| Fire / vegetation / built-up change      | Representative indicator cases       | \n| No meaningful change      | At least 20% of questions       | \n| Insufficient evidence      | At least 10% of questions       | \n| Unknown site and period      | At least 50% of private questions       | \n\n \n \n \n\n## Site, question and answer records \n\n* Stable neutral site_id, geometry, radius, country/region, available period, named zones and question IDs. \n* Separate question records with natural-language text, analysis type, periods, expected unit and required output fields. \n* Development answers with reference values or classes, accepted ranges, tolerance, method, scene count, confidence and evidence dates. \n* Evidence records with provider, collection, scene/item ID, capture date, bands, role, licence and attribution. \n* Small reference chips, reviewed polygons and retrieval scripts; no bulk source imagery unless redistribution is approved. \n\n \n\n| Output | Initial Tolerance  | \n|-------- | -------- | \n| Area      | ±15%       | \n| Spectral index      | ±0.05       | \n| Presence / removal status      | Exact class       | \n| Timing      | Inside accepted observation window       | \n| Percentage change      | ±10 percentage points      | \n| Confidence      | Same or adjacent band       | \n\n\n\n \n\n## Ground-truth quality control \n\n* Select comparable observations and calculate reference outputs. \n* Review against higher-resolution or independent evidence. \n* Have a second reviewer verify every label. \n* Adjudicate disagreements above 10% area or one month timing. \n* Record uncertainty, provenance, licences, version and checksums. \n\n# Deliverables \n\n* Complete source code and repository history. \n* Docker Compose configuration, API and web viewer. \n* Automated tests for calculations, schemas and unknown-site handling. \n* Results for all supplied development sites. \n* COG, GeoJSON, PNG and JSONL outputs. \n* Method note up to four pages, including river-connectivity and removal analysis. \n* Demonstration video up to five minutes. \n* README with setup, providers, environment variables, resources, runtime and licences. \n\n# Evaluation and Scoring \n \n\n| Criterion  | Points  | Focus  |\n|-------- | -------- | -------- |\n| Presence, removal and timing     | 20      | Structure/barrier status and supported timing      |\n| Indicator and hydrological accuracy      | 20      | Water, flood and other measurements      |\n| Answer quality      | 15      | Correct values, units, periods, evidence and refusals     |\n| Calibration      | 5      | Confidence and needs_review behavior      |\n| Evidence and clarity      | 15      | Traceability, imagery and caveats      |\n| Engineering quality      | 15      | Runtime, APIs, tests, security and portability      |\n| Generality and method     | 10     | Unseen sites/periods and no per-site tuning      |\n \n \nA submission that does not build, cannot reproduce results, hard-codes benchmark answers or reports values without traceable observations may receive a score of zero. \n\n# Submission Guidelines \n\n* **Single Archive:** Submit one ZIP archive through the challenge page containing the repository, generated outputs, answer file, method note, README and video link.\n*\t**Docker Compose Placement:** Place docker-compose.yml (or compose.yaml) at the ZIP root or at most one directory level down. Deeper nesting will prevent the automated evaluation launcher from detecting your stack and may cause fallback to static review.\n*\t**Include Benchmark Data:** Bundle the starter pack / benchmark data/ and sites/ fixtures inside your submitted ZIP. The live verification environment does not inject external organiser datasets at runtime.\n*\t**Security Scan Integrity:** Automated static analysis (Semgrep) and container/dependency scanning (Trivy) run against all submissions. Do not modify .semgrepignore or trivy.yaml to suppress findings, and do not place executable source code, scripts or credentials inside data/, sites/, examples/ or docs/.\n*\t**Licensing & Credentials:** List every dataset, model, library and service with its licence. Do not include credentials or private API keys.\n*\t**Clarifications:** Use the challenge forum for clarifications; official responses become part of the requirements.\n \n\n# Success Definition \n\nA successful solution is a general analytical pipeline, not a predefined map demo or location-specific answer set. It must retrieve observations for unseen reasonable requests, measure change, identify uncertainty, distinguish correlation from causation and provide evidence another reviewer can verify. \n\n**Launch-ready emphasis** \n\nThe mandatory scope now includes European river barrier, dam and weir removal cases; connected-river and before/after hydrological analysis; unknown-location and unknown-period operation.",
+    "descriptionFormat": "markdown",
+    "projectId": 1000289,
+    "typeId": "927abff4-7af9-4145-8ba1-577c16e64e2e",
+    "trackId": "9b6fc876-f4d9-4ccb-9dfd-419247628825",
+    "timelineTemplateId": "b1c2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
+    "numOfRegistrants": 11,
+    "numOfSubmissions": 1,
+    "numOfCheckpointSubmissions": 0,
+    "currentPhaseNames": [
+      "Submission",
+      "Registration"
+    ],
+    "wiproAllowed": false,
+    "funChallenge": false,
+    "tags": [
+      "Rapid Development Match",
+      "AI Exponential League",
+      "AI"
+    ],
+    "groups": [],
+    "submissionStartDate": "2026-12-11T15:48:58.048Z",
+    "submissionEndDate": "2026-12-15T15:20:02.000Z",
+    "registrationStartDate": "2026-12-11T15:48:58.049Z",
+    "registrationEndDate": "2026-12-15T15:20:02.000Z",
+    "startDate": "2026-12-11T15:48:58.048Z",
+    "endDate": "2026-12-19T03:20:02.000Z",
+    "status": "ACTIVE",
+    "approvalStatus": "APPROVED",
+    "approvalApprovedBy": "kiril.kartunov",
+    "createdBy": "500013983",
+    "updatedBy": "40165501",
+    "metadata": [
+      {
+        "name": "allowAllRegistrantsToDownloadWinningSubmissions",
+        "value": "false"
+      },
+      {
+        "name": "is_test_challenge",
+        "value": "false"
+      },
+      {
+        "name": "challengeStartMode",
+        "value": "scheduled"
+      }
+    ],
+    "phases": [
+      {
+        "id": "75a495b6-0d0b-4ce7-a4f4-f99b6538e90f",
+        "phaseId": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
+        "name": "Submission",
+        "description": "Submission Phase",
+        "isOpen": true,
+        "duration": 343863,
+        "scheduledStartDate": "2026-12-11T15:48:58.048Z",
+        "scheduledEndDate": "2026-12-15T15:20:02.000Z",
+        "actualStartDate": "2026-12-11T15:48:58.048Z",
+        "constraints": []
+      },
+      {
+        "id": "14bf3727-a297-4a5a-a5d7-adc3ac88cf15",
+        "phaseId": "a93544bc-c165-4af4-b55e-18f3593b457a",
+        "name": "Registration",
+        "description": "Registration Phase",
+        "isOpen": true,
+        "duration": 343863,
+        "scheduledStartDate": "2026-12-11T15:48:58.049Z",
+        "scheduledEndDate": "2026-12-15T15:20:02.000Z",
+        "actualStartDate": "2026-12-11T15:48:58.049Z",
+        "constraints": []
+      },
+      {
+        "id": "ed21b8e5-9031-4f69-a2e5-b285ff551a23",
+        "phaseId": "c3a4d5e6-f7b8-4c9d-a0e1-2b3c4d5e6f7a",
+        "name": "AI Review",
+        "description": "AI Review Phase",
+        "isOpen": false,
+        "predecessor": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
+        "duration": 86400,
+        "scheduledStartDate": "2026-12-15T15:20:02.000Z",
+        "scheduledEndDate": "2026-12-16T15:20:02.000Z",
+        "constraints": []
+      },
+      {
+        "id": "679a2e6a-5c11-497e-8f7b-dbaf02924d6f",
+        "phaseId": "ad985cff-ad3e-44de-b54e-3992505ba0ae",
+        "name": "Approval",
+        "description": "Approval Phase",
+        "isOpen": false,
+        "predecessor": "c3a4d5e6-f7b8-4c9d-a0e1-2b3c4d5e6f7a",
+        "duration": 216000,
+        "scheduledStartDate": "2026-12-16T15:20:02.000Z",
+        "scheduledEndDate": "2026-12-19T03:20:02.000Z",
+        "constraints": []
+      }
+    ],
+    "discussions": [
+      {
+        "name": "Satellite Change  Detection Assistant",
+        "type": "CHALLENGE",
+        "provider": "topcoder",
+        "url": "https://www.topcoder.com/opportunities/challenge/8480b53d-31a3-4931-a282-430c1b31de10?tab=forum",
+        "id": "85b0778a-fa11-4329-b7fb-5ac719e19e8a",
+        "options": []
+      }
+    ],
+    "events": [],
+    "prizeSets": [
+      {
+        "type": "PLACEMENT",
+        "prizes": [
+          {
+            "type": "USD",
+            "value": 300
+          },
+          {
+            "type": "USD",
+            "value": 200
+          },
+          {
+            "type": "USD",
+            "value": 100
+          }
+        ]
+      }
+    ],
+    "reviewers": [
+      {
+        "scorecardId": "a8b69L06-5ODNI",
+        "isMemberReview": false,
+        "phaseId": "aa5a3f78-79e0-4bf7-93ff-b11e8f5b398b",
+        "aiWorkflowId": "awsO55_MAX_LV",
+        "shouldOpenOpportunity": false
+      },
+      {
+        "scorecardId": "BsOxH1uewRPliT",
+        "isMemberReview": false,
+        "phaseId": "aa5a3f78-79e0-4bf7-93ff-b11e8f5b398b",
+        "aiWorkflowId": "awsH55_SAST_2",
+        "shouldOpenOpportunity": false
+      },
+      {
+        "scorecardId": "9yr660Thr9gbVG",
+        "isMemberReview": false,
+        "phaseId": "aa5a3f78-79e0-4bf7-93ff-b11e8f5b398b",
+        "aiWorkflowId": "awsH55_TRIVY1",
+        "shouldOpenOpportunity": false
+      }
+    ],
+    "terms": [
+      {
+        "id": "0a507fb7-3fe0-402b-b121-1a24af4a9cf1",
+        "roleId": "732339e7-8e30-49d7-9198-cccf9451e221"
+      }
+    ],
+    "skills": [
+      {
+        "id": "9c468275-a1c1-4b65-bdf4-c2f0ed30e1e2",
+        "name": "Remote Sensing",
+        "category": {
+          "id": "6b9717ef-9520-4507-9039-2acedbec002d",
+          "name": "Geospatial Information Systems (GIS)"
+        }
+      },
+      {
+        "id": "5675d948-e5ed-4a7b-abd0-d1cd5f2c5c71",
+        "name": "Geospatial Analysis",
+        "category": {
+          "id": "6b9717ef-9520-4507-9039-2acedbec002d",
+          "name": "Geospatial Information Systems (GIS)"
+        }
+      },
+      {
+        "id": "34e958b6-505e-4e58-bec9-f4690c12ba08",
+        "name": "Spatial Analysis",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "51b0f317-a1f8-439b-8672-c20e8efa87ff",
+        "name": "Uncertainty Quantification",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "c4a03eb7-09f0-4d6f-b097-f2a6cdda3a94",
+        "name": "Causal Inference",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "0a964e75-fb43-4e0f-bbd2-3dbd9a1cbb01",
+        "name": "Natural Language Processing",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "737788ff-96e4-4a2d-9370-dbb665b2932f",
+        "name": "Question Answering",
+        "category": {
+          "id": "a1289278-a734-4523-918f-ea0f05667e24",
+          "name": "Machine Learning and AI"
+        }
+      },
+      {
+        "id": "266ac85b-2ba0-4338-96a9-61a264cfd546",
+        "name": "REST API Development",
+        "category": {
+          "id": "481b5ebc-2fe6-45ed-a90c-736936d458d7",
+          "name": "Programming and Development"
+        }
+      },
+      {
+        "id": "41e347b9-2402-41e8-a827-e9305613ab5b",
+        "name": "Web Application Development",
+        "category": {
+          "id": "5aadafad-da63-488e-8499-32b596215789",
+          "name": "Web Development"
+        }
+      },
+      {
+        "id": "11e6aacb-bab1-483b-ac16-4d8f9ea33025",
+        "name": "Docker Compose",
+        "category": {
+          "id": "e2429c1b-7609-49e0-93cc-341a89e12269",
+          "name": "DevOps and Automation"
+        }
+      },
+      {
+        "id": "442edbbd-b876-439a-9607-225008540663",
+        "name": "OpenStreetMap",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "85323944-93e4-4622-9460-4fd16f897531",
+        "name": "Geojson",
+        "category": {
+          "id": "481b5ebc-2fe6-45ed-a90c-736936d458d7",
+          "name": "Programming and Development"
+        }
+      },
+      {
+        "id": "fcbac194-35ab-4a31-aa7c-a2867fff9c4b",
+        "name": "Python",
+        "category": {
+          "id": "481b5ebc-2fe6-45ed-a90c-736936d458d7",
+          "name": "Programming and Development"
+        }
+      },
+      {
+        "id": "be85b096-b841-45b4-a5cb-1d3ee7ce1126",
+        "name": "Docker",
+        "category": {
+          "id": "e2429c1b-7609-49e0-93cc-341a89e12269",
+          "name": "DevOps and Automation"
+        }
+      },
+      {
+        "id": "c4626b6c-3062-47f0-aec1-833b94fe8ba1",
+        "name": "Large Language Modeling",
+        "category": {
+          "id": "a1289278-a734-4523-918f-ea0f05667e24",
+          "name": "Machine Learning and AI"
+        }
+      },
+      {
+        "id": "a7ef82a9-a214-4e71-afd5-e08cf5238da0",
+        "name": "Satellite Imagery",
+        "category": {
+          "id": "6b9717ef-9520-4507-9039-2acedbec002d",
+          "name": "Geospatial Information Systems (GIS)"
+        }
+      },
+      {
+        "id": "83f591e8-61d7-430b-8b08-a73009e24f24",
+        "name": "Coordinate Systems",
+        "category": {
+          "id": "6b9717ef-9520-4507-9039-2acedbec002d",
+          "name": "Geospatial Information Systems (GIS)"
+        }
+      },
+      {
+        "id": "8bd53441-8c4d-4021-847c-24dadbaa7a75",
+        "name": "Time Series Analysis And Forecasting",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "1b97cf0a-9e55-4ad5-9f8e-f37bcd9fdfa1",
+        "name": "Data Caching",
+        "category": {
+          "id": "e50b1794-e08d-4dc3-a4b1-6b5213c7da8e",
+          "name": "Databases and Data Warehousing"
+        }
+      },
+      {
+        "id": "5ab4c589-1cb7-448d-998e-9056185070bd",
+        "name": "Raster Graphics",
+        "category": {
+          "id": "3eb5163c-cd3f-4c7d-b059-95c901bc2066",
+          "name": "User Experience Design and Multimedia"
+        }
+      },
+      {
+        "id": "5118ca56-e344-425d-b67e-357ed7646421",
+        "name": "Data-Flow Analysis",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "cae0a7da-b065-48e1-bdab-ace7bdf9ef43",
+        "name": "Time Series Modeling",
+        "category": {
+          "id": "4064574c-befa-4fb3-a8e2-34038d7f845b",
+          "name": "Data Analysis and Big Data"
+        }
+      },
+      {
+        "id": "5416adee-0dbe-4e7f-84c8-7021a4ddacef",
+        "name": "Vector Data",
+        "category": {
+          "id": "e50b1794-e08d-4dc3-a4b1-6b5213c7da8e",
+          "name": "Databases and Data Warehousing"
+        }
+      },
+      {
+        "id": "79308fb7-b1d2-45a1-a88d-9c47b9e23759",
+        "name": "Software Documentation",
+        "category": {
+          "id": "aa495f25-2f2d-4334-9b6f-2ffe11d835d2",
+          "name": "Software Development Lifecycle (SDLC)"
+        }
+      },
+      {
+        "id": "596f563d-c54e-4a46-9a45-3b212e930e20",
+        "name": "Program Optimization",
+        "category": {
+          "id": "481b5ebc-2fe6-45ed-a90c-736936d458d7",
+          "name": "Programming and Development"
+        }
+      }
+    ],
+    "attachments": [],
+    "track": {
+      "id": "9b6fc876-f4d9-4ccb-9dfd-419247628825",
+      "name": "Development",
+      "track": "DEVELOPMENT"
+    },
+    "type": {
+      "id": "927abff4-7af9-4145-8ba1-577c16e64e2e",
+      "name": "Challenge"
+    },
+    "numOfPosts": 0,
+    "totalSubmissions": 6,
+    "numOfSubmitters": 1,
+    "legacy": {
+      "reviewType": "INTERNAL",
+      "confidentialityType": "public",
+      "directProjectId": 42734,
+      "isTask": false,
+      "useSchedulingAPI": true,
+      "pureV5Task": false,
+      "pureV5": false,
+      "selfService": false
+    },
+    "task": {
+      "isTask": false,
+      "isAssigned": false
+    },
+    "created": "2026-12-09T08:30:15.422Z",
+    "updated": "2026-12-11T15:48:58.060Z",
+    "overview": {
+      "totalPrizes": 600,
+      "type": "USD"
+    },
+    "currentPhase": {
+      "id": "14bf3727-a297-4a5a-a5d7-adc3ac88cf15",
+      "phaseId": "a93544bc-c165-4af4-b55e-18f3593b457a",
+      "name": "Registration",
+      "description": "Registration Phase",
+      "isOpen": true,
+      "duration": 343863,
+      "scheduledStartDate": "2026-12-11T15:48:58.049Z",
+      "scheduledEndDate": "2026-12-15T15:20:02.000Z",
+      "actualStartDate": "2026-12-11T15:48:58.049Z",
+      "constraints": []
+    },
+    "stalled": false
+  }
+]
