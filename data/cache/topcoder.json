@@ -8,12 +8,11 @@
     "typeId": "927abff4-7af9-4145-8ba1-577c16e64e2e",
     "trackId": "9b6fc876-f4d9-4ccb-9dfd-419247628825",
     "timelineTemplateId": "b1c2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
-    "numOfRegistrants": 75,
-    "numOfSubmissions": 40,
+    "numOfRegistrants": 84,
+    "numOfSubmissions": 50,
     "numOfCheckpointSubmissions": 0,
     "currentPhaseNames": [
-      "Submission",
-      "Registration"
+      "AI Review"
     ],
     "wiproAllowed": false,
     "funChallenge": false,
@@ -24,9 +23,9 @@
     ],
     "groups": [],
     "submissionStartDate": "2026-12-11T15:48:58.048Z",
-    "submissionEndDate": "2026-12-15T15:20:02.000Z",
+    "submissionEndDate": "2026-12-15T15:20:02.250Z",
     "registrationStartDate": "2026-12-11T15:48:58.049Z",
-    "registrationEndDate": "2026-12-15T15:20:02.000Z",
+    "registrationEndDate": "2026-12-15T15:20:19.782Z",
     "startDate": "2026-12-11T15:48:58.048Z",
     "endDate": "2026-12-19T03:20:02.000Z",
     "status": "ACTIVE",
@@ -54,11 +53,12 @@
         "phaseId": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
         "name": "Submission",
         "description": "Submission Phase",
-        "isOpen": true,
+        "isOpen": false,
         "duration": 343863,
         "scheduledStartDate": "2026-12-11T15:48:58.048Z",
         "scheduledEndDate": "2026-12-15T15:20:02.000Z",
         "actualStartDate": "2026-12-11T15:48:58.048Z",
+        "actualEndDate": "2026-12-15T15:20:02.250Z",
         "constraints": []
       },
       {
@@ -66,11 +66,12 @@
         "phaseId": "a93544bc-c165-4af4-b55e-18f3593b457a",
         "name": "Registration",
         "description": "Registration Phase",
-        "isOpen": true,
+        "isOpen": false,
         "duration": 343863,
         "scheduledStartDate": "2026-12-11T15:48:58.049Z",
         "scheduledEndDate": "2026-12-15T15:20:02.000Z",
         "actualStartDate": "2026-12-11T15:48:58.049Z",
+        "actualEndDate": "2026-12-15T15:20:19.782Z",
         "constraints": []
       },
       {
@@ -78,11 +79,12 @@
         "phaseId": "c3a4d5e6-f7b8-4c9d-a0e1-2b3c4d5e6f7a",
         "name": "AI Review",
         "description": "AI Review Phase",
-        "isOpen": false,
+        "isOpen": true,
         "predecessor": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
         "duration": 86400,
-        "scheduledStartDate": "2026-12-15T15:20:02.000Z",
-        "scheduledEndDate": "2026-12-16T15:20:02.000Z",
+        "scheduledStartDate": "2026-12-15T15:20:19.715Z",
+        "scheduledEndDate": "2026-12-16T15:20:19.715Z",
+        "actualStartDate": "2026-12-15T15:20:19.715Z",
         "constraints": []
       },
       {
@@ -93,8 +95,8 @@
         "isOpen": false,
         "predecessor": "c3a4d5e6-f7b8-4c9d-a0e1-2b3c4d5e6f7a",
         "duration": 216000,
-        "scheduledStartDate": "2026-12-16T15:20:02.000Z",
-        "scheduledEndDate": "2026-12-19T03:20:02.000Z",
+        "scheduledStartDate": "2026-12-16T15:20:19.715Z",
+        "scheduledEndDate": "2026-12-19T03:20:19.715Z",
         "constraints": []
       }
     ],
@@ -370,8 +372,8 @@
       "name": "Challenge"
     },
     "numOfPosts": 0,
-    "totalSubmissions": 71,
-    "numOfSubmitters": 40,
+    "totalSubmissions": 103,
+    "numOfSubmitters": 50,
     "legacy": {
       "reviewType": "INTERNAL",
       "confidentialityType": "public",
@@ -387,21 +389,22 @@
       "isAssigned": false
     },
     "created": "2026-12-09T08:30:15.422Z",
-    "updated": "2026-12-11T15:48:58.060Z",
+    "updated": "2026-12-15T15:20:19.788Z",
     "overview": {
       "totalPrizes": 600,
       "type": "USD"
     },
     "currentPhase": {
-      "id": "14bf3727-a297-4a5a-a5d7-adc3ac88cf15",
-      "phaseId": "a93544bc-c165-4af4-b55e-18f3593b457a",
-      "name": "Registration",
-      "description": "Registration Phase",
+      "id": "ed21b8e5-9031-4f69-a2e5-b285ff551a23",
+      "phaseId": "c3a4d5e6-f7b8-4c9d-a0e1-2b3c4d5e6f7a",
+      "name": "AI Review",
+      "description": "AI Review Phase",
       "isOpen": true,
-      "duration": 343863,
-      "scheduledStartDate": "2026-12-11T15:48:58.049Z",
-      "scheduledEndDate": "2026-12-15T15:20:02.000Z",
-      "actualStartDate": "2026-12-11T15:48:58.049Z",
+      "predecessor": "6950164f-3c5e-4bdc-abc8-22aaf5a1bd49",
+      "duration": 86400,
+      "scheduledStartDate": "2026-12-15T15:20:19.715Z",
+      "scheduledEndDate": "2026-12-16T15:20:19.715Z",
+      "actualStartDate": "2026-12-15T15:20:19.715Z",
       "constraints": []
     },
     "stalled": false
