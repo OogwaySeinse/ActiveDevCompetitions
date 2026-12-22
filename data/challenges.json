@@ -1,26 +1,26 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T14:41:39Z",
+    "generated_at": "2026-12-22T13:44:18Z",
     "total_active": 209,
-    "contest_prize_usd": 371208.7,
+    "contest_prize_usd": 391451.7,
     "max_bounty_usd": 75000.0,
-    "bounty_pool_usd": 459045.0,
-    "ending_soon_count": 20,
+    "bounty_pool_usd": 452395.0,
+    "ending_soon_count": 21,
     "platforms_count": 17,
     "by_type": {
       "oss_bounty": 98,
-      "hackathon": 93,
-      "coding_contest": 9,
-      "fellowship": 9
+      "hackathon": 94,
+      "fellowship": 9,
+      "coding_contest": 8
     },
     "platforms": {
       "Bugcrowd": 48,
       "Devpost": 44,
       "Algora / GitHub": 28,
       "Devfolio": 24,
-      "MLH": 22,
+      "MLH": 23,
       "GitHub Bounties": 22,
-      "Codeforces": 7,
+      "Codeforces": 6,
       "HackerEarth": 4,
       "LeetCode": 2,
       "Outreachy": 1,
@@ -34,48 +34,33 @@
     },
     "categories": {
       "Security & AppSec": 49,
-      "Full-Stack & Web Apps": 44,
-      "Open Source & Core Systems": 42,
-      "AI Agents & LLM Apps": 38,
+      "Open Source & Core Systems": 44,
+      "AI Agents & LLM Apps": 43,
+      "Full-Stack & Web Apps": 43,
       "Fintech & Enterprise Systems": 14,
-      "Algorithms & Competitive Coding": 10,
-      "Cloud, DevOps & Infra": 4,
-      "Game Dev, XR & Creative Tech": 4,
-      "Data Engineering & Databases": 2,
-      "Developer Tools & CLI": 2
+      "Algorithms & Competitive Coding": 9,
+      "Cloud, DevOps & Infra": 3,
+      "Developer Tools & CLI": 2,
+      "Game Dev, XR & Creative Tech": 1,
+      "Data Engineering & Databases": 1
     },
     "ecosystems": {
-      "Web & Full-Stack": 81,
+      "Web & Full-Stack": 82,
       "Open Source / GitHub": 73,
       "AI / LLM Stack": 19,
-      "Cross-Stack / General": 11,
-      "Systems & Native": 10,
-      "Cloud & Kubernetes": 6,
+      "Systems & Native": 12,
+      "Cross-Stack / General": 10,
       "Mobile (iOS / Android)": 6,
-      "Data & Streaming": 3
+      "Cloud & Kubernetes": 5,
+      "Data & Streaming": 2
     },
     "history": {
-      "new_challenges": 12,
-      "prize_changes": 0,
+      "new_challenges": 14,
+      "prize_changes": 2,
       "deadline_changes": 2,
-      "tracked_total": 734
+      "tracked_total": 737
     },
     "trend": [
-      {
-        "date": "2026-10-21",
-        "total_active": 208,
-        "by_type": {
-          "hackathon": 127,
-          "oss_bounty": 64,
-          "coding_contest": 8,
-          "fellowship": 9
-        },
-        "contest_prize_usd": 1496816.65,
-        "bounty_pool_usd": 422210.0,
-        "new_count": 33,
-        "prize_changes": 0,
-        "deadline_changes": 1
-      },
       {
         "date": "2026-10-22",
         "total_active": 220,
@@ -976,6 +961,21 @@
         "new_count": 12,
         "prize_changes": 0,
         "deadline_changes": 2
+      },
+      {
+        "date": "2026-12-22",
+        "total_active": 209,
+        "by_type": {
+          "hackathon": 94,
+          "oss_bounty": 98,
+          "coding_contest": 8,
+          "fellowship": 9
+        },
+        "contest_prize_usd": 416651.7,
+        "bounty_pool_usd": 452395.0,
+        "new_count": 14,
+        "prize_changes": 2,
+        "deadline_changes": 2
       }
     ],
     "sources": [
@@ -983,65 +983,65 @@
         "name": "devpost",
         "status": "ok",
         "count": 44,
-        "duration_ms": 1490,
+        "duration_ms": 1538,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "topcoder",
         "status": "ok",
         "count": 0,
-        "duration_ms": 618,
+        "duration_ms": 567,
         "error": "No live challenges right now",
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "github_bounties",
         "status": "ok",
         "count": 53,
-        "duration_ms": 4129,
+        "duration_ms": 2676,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "devfolio",
         "status": "cached",
         "count": 24,
-        "duration_ms": 224,
+        "duration_ms": 247,
         "error": "Live scrape returned 0 records; used still-valid cached snapshot",
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "mlh",
         "status": "ok",
         "count": 24,
-        "duration_ms": 637,
+        "duration_ms": 643,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "hackerearth",
         "status": "ok",
         "count": 4,
-        "duration_ms": 943,
+        "duration_ms": 948,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "codeforces",
         "status": "ok",
-        "count": 11,
-        "duration_ms": 815,
+        "count": 10,
+        "duration_ms": 979,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "bugcrowd",
         "status": "ok",
         "count": 48,
-        "duration_ms": 1617,
+        "duration_ms": 1780,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       },
       {
         "name": "curated",
@@ -1049,11 +1049,54 @@
         "count": 9,
         "duration_ms": 0,
         "error": null,
-        "updated_at": "2026-12-21T14:41:39Z"
+        "updated_at": "2026-12-22T13:44:18Z"
       }
     ]
   },
   "challenges": [
+    {
+      "id": "2369ca383179c3",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "platform": "Devpost",
+      "source": "devpost",
+      "url": "https://codegeist2026.devpost.com/",
+      "prize": "$120K",
+      "prize_usd": 120000.0,
+      "prize_currency": "USD",
+      "prize_raw": "$<span data-currency-value>120,000</span>",
+      "start_date": "2026-10-27T00:00:00Z",
+      "end_date": "2026-12-22T23:59:00Z",
+      "days_remaining": 0,
+      "status": "ending_soon",
+      "challenge_type": "hackathon",
+      "category": "AI Agents & LLM Apps",
+      "ecosystem": "Web & Full-Stack",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "tags": [
+        "devpost",
+        "enterprise",
+        "hackathon",
+        "machine learning/ai",
+        "online",
+        "productivity"
+      ],
+      "description": "Atlassian hackathon · Online · themes: Machine Learning/AI, Enterprise, Productivity.",
+      "organizer": "Atlassian",
+      "difficulty": "Advanced",
+      "mode": "Online",
+      "participants_count": 13213,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
+      "first_seen_at": "2026-10-28",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:20Z"
+    },
     {
       "id": "cfbdb9172f4b90",
       "title": "Creators AI Winter Challenge",
@@ -1065,7 +1108,7 @@
       "prize_currency": "USD",
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-11-19T00:00:00Z",
-      "end_date": "2026-12-21T23:59:00Z",
+      "end_date": "2026-12-22T23:59:00Z",
       "days_remaining": 0,
       "status": "ending_soon",
       "challenge_type": "hackathon",
@@ -1087,7 +1130,7 @@
       "organizer": "Creators AI ",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 378,
+      "participants_count": 388,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
@@ -1095,7 +1138,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 1,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "d5400223f56598",
@@ -1108,7 +1151,7 @@
       "prize_currency": "USD",
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-02T00:00:00Z",
-      "end_date": "2026-12-21T23:59:00Z",
+      "end_date": "2026-12-22T23:59:00Z",
       "days_remaining": 0,
       "status": "ending_soon",
       "challenge_type": "hackathon",
@@ -1130,7 +1173,7 @@
       "organizer": "Hackspire AI",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 212,
+      "participants_count": 222,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
@@ -1138,50 +1181,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 1,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "2369ca383179c3",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "platform": "Devpost",
-      "source": "devpost",
-      "url": "https://codegeist2026.devpost.com/",
-      "prize": "$120K",
-      "prize_usd": 120000.0,
-      "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>120,000</span>",
-      "start_date": "2026-10-27T00:00:00Z",
-      "end_date": "2026-12-22T23:59:00Z",
-      "days_remaining": 1,
-      "status": "ending_soon",
-      "challenge_type": "hackathon",
-      "category": "AI Agents & LLM Apps",
-      "ecosystem": "Web & Full-Stack",
-      "languages": [
-        "TypeScript",
-        "Python"
-      ],
-      "tags": [
-        "devpost",
-        "enterprise",
-        "hackathon",
-        "machine learning/ai",
-        "online",
-        "productivity"
-      ],
-      "description": "Atlassian hackathon · Online · themes: Machine Learning/AI, Enterprise, Productivity.",
-      "organizer": "Atlassian",
-      "difficulty": "Advanced",
-      "mode": "Online",
-      "participants_count": 12373,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "first_seen_at": "2026-10-28",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8bd861fb565d09",
@@ -1195,7 +1195,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-04T00:00:00Z",
       "end_date": "2026-12-24T23:59:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1216,7 +1216,7 @@
       "organizer": "LoveHack",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 453,
+      "participants_count": 473,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/855/318/datas/medium_square.jpg",
@@ -1224,7 +1224,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "f5f877cf4111ef",
@@ -1238,7 +1238,7 @@
       "prize_raw": "₹ <span data-currency-value>0</span>",
       "start_date": "2026-11-05T00:00:00Z",
       "end_date": "2026-12-24T23:59:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -1259,7 +1259,7 @@
       "organizer": "Tech Council - Jain Univeristy",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 235,
+      "participants_count": 257,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
@@ -1267,7 +1267,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "a2dad39e7160d7",
@@ -1281,7 +1281,7 @@
       "prize_raw": "$<span data-currency-value>4,500</span>",
       "start_date": "2026-11-07T00:00:00Z",
       "end_date": "2026-12-25T23:59:00Z",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1302,7 +1302,7 @@
       "organizer": "cite & slayy",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 1667,
+      "participants_count": 1716,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png",
@@ -1310,7 +1310,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b90c4e36e0b1db",
@@ -1324,7 +1324,7 @@
       "prize_raw": "$CAD <span data-currency-value>1,050</span>",
       "start_date": "2026-11-01T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1345,7 +1345,7 @@
       "organizer": "Shail & Sharaf",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 1822,
+      "participants_count": 1867,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
@@ -1353,7 +1353,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "62ab801450a4d1",
@@ -1367,7 +1367,7 @@
       "prize_raw": "$<span data-currency-value>50</span>",
       "start_date": "2026-11-23T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -1388,7 +1388,7 @@
       "organizer": "Perceive",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 163,
+      "participants_count": 169,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/987/844/datas/medium_square.jpeg",
@@ -1396,7 +1396,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "d7efb664735897",
@@ -1410,7 +1410,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-05T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -1421,17 +1421,17 @@
       ],
       "tags": [
         "beginner friendly",
-        "covid-19",
         "devpost",
         "education",
         "hackathon",
+        "health",
         "online"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, COVID-19, Education.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Education, Health.",
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 161,
+      "participants_count": 165,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/196/datas/medium_square.png",
@@ -1439,7 +1439,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "1b446b125034ec",
@@ -1453,10 +1453,10 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-10T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
-      "category": "Fintech & Enterprise Systems",
+      "category": "AI Agents & LLM Apps",
       "ecosystem": "Web & Full-Stack",
       "languages": [
         "TypeScript",
@@ -1467,14 +1467,14 @@
         "devpost",
         "education",
         "hackathon",
-        "low/no code",
+        "machine learning/ai",
         "online"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Education, Low/No Code.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Education, Machine Learning/AI.",
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 99,
+      "participants_count": 105,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/046/datas/medium_square.png",
@@ -1482,7 +1482,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "17f1d8826ba0a2",
@@ -1496,28 +1496,28 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-10T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
-      "category": "Cloud, DevOps & Infra",
-      "ecosystem": "Cloud & Kubernetes",
+      "category": "Fintech & Enterprise Systems",
+      "ecosystem": "Web & Full-Stack",
       "languages": [
-        "Go",
+        "TypeScript",
         "Python"
       ],
       "tags": [
         "beginner friendly",
         "design",
-        "devops",
         "devpost",
+        "education",
         "hackathon",
         "online"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Design, DevOps.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Design, Education.",
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 80,
+      "participants_count": 89,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/923/datas/medium_square.png",
@@ -1525,7 +1525,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8b3f3a253c2be9",
@@ -1539,92 +1539,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-05T00:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
-      "status": "ending_soon",
-      "challenge_type": "hackathon",
-      "category": "Game Dev, XR & Creative Tech",
-      "ecosystem": "Web & Full-Stack",
-      "languages": [
-        "TypeScript",
-        "Python"
-      ],
-      "tags": [
-        "ar/vr",
-        "beginner friendly",
-        "devpost",
-        "education",
-        "hackathon",
-        "online"
-      ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: AR/VR, Beginner Friendly, Education.",
-      "organizer": "GlobalInnovationLeague",
-      "difficulty": "Beginner",
-      "mode": "Online",
-      "participants_count": 181,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/medium_square.png",
-      "first_seen_at": "2026-12-06",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "f500637111aede",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "platform": "Devpost",
-      "source": "devpost",
-      "url": "https://neuro-quest.devpost.com/",
-      "prize": "$0",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>0</span>",
-      "start_date": "2026-12-05T00:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
-      "status": "ending_soon",
-      "challenge_type": "hackathon",
-      "category": "Data Engineering & Databases",
-      "ecosystem": "Data & Streaming",
-      "languages": [
-        "Python",
-        "SQL"
-      ],
-      "tags": [
-        "databases",
-        "design",
-        "devpost",
-        "hackathon",
-        "online"
-      ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: Databases, Design.",
-      "organizer": "GlobalInnovationLeague",
-      "difficulty": "Intermediate",
-      "mode": "Online",
-      "participants_count": 184,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/medium_square.png",
-      "first_seen_at": "2026-12-06",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "a60689dd736400",
-      "title": "Smart Infrastructure",
-      "platform": "Devpost",
-      "source": "devpost",
-      "url": "https://smart-infrastructure.devpost.com/",
-      "prize": "$0",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>0</span>",
-      "start_date": "2026-12-10T00:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -1638,14 +1553,100 @@
         "devpost",
         "education",
         "hackathon",
-        "low/no code",
+        "health",
         "online"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Education, Low/No Code.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Education, Health.",
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 82,
+      "participants_count": 187,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/medium_square.png",
+      "first_seen_at": "2026-12-06",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:20Z"
+    },
+    {
+      "id": "f500637111aede",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "platform": "Devpost",
+      "source": "devpost",
+      "url": "https://neuro-quest.devpost.com/",
+      "prize": "$0",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "$<span data-currency-value>0</span>",
+      "start_date": "2026-12-05T00:00:00Z",
+      "end_date": "2026-12-26T23:59:00Z",
+      "days_remaining": 4,
+      "status": "ending_soon",
+      "challenge_type": "hackathon",
+      "category": "AI Agents & LLM Apps",
+      "ecosystem": "Web & Full-Stack",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "tags": [
+        "beginner friendly",
+        "devpost",
+        "hackathon",
+        "health",
+        "machine learning/ai",
+        "online"
+      ],
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Health, Machine Learning/AI.",
+      "organizer": "GlobalInnovationLeague",
+      "difficulty": "Beginner",
+      "mode": "Online",
+      "participants_count": 192,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/medium_square.png",
+      "first_seen_at": "2026-12-06",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:20Z"
+    },
+    {
+      "id": "a60689dd736400",
+      "title": "Smart Infrastructure",
+      "platform": "Devpost",
+      "source": "devpost",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "prize": "$0",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "$<span data-currency-value>0</span>",
+      "start_date": "2026-12-10T00:00:00Z",
+      "end_date": "2026-12-26T23:59:00Z",
+      "days_remaining": 4,
+      "status": "ending_soon",
+      "challenge_type": "hackathon",
+      "category": "Open Source & Core Systems",
+      "ecosystem": "Systems & Native",
+      "languages": [
+        "Rust",
+        "C / C++"
+      ],
+      "tags": [
+        "beginner friendly",
+        "devpost",
+        "hackathon",
+        "iot",
+        "online",
+        "social good"
+      ],
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, IoT, Social Good.",
+      "organizer": "GlobalInnovationLeague",
+      "difficulty": "Beginner",
+      "mode": "Online",
+      "participants_count": 88,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/medium_square.png",
@@ -1653,7 +1654,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b6e3c68a8d7009",
@@ -1661,13 +1662,13 @@
       "platform": "Devpost",
       "source": "devpost",
       "url": "https://forgehacks-december-2026.devpost.com/",
-      "prize": "$31K",
-      "prize_usd": 30901.0,
+      "prize": "$33K",
+      "prize_usd": 33001.0,
       "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>30,901</span>",
+      "prize_raw": "$<span data-currency-value>33,001</span>",
       "start_date": "2026-12-20T00:00:00Z",
       "end_date": "2026-12-27T23:59:00Z",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1688,15 +1689,58 @@
       "organizer": "ForgeHacks",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 1778,
+      "participants_count": 1914,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
       "first_seen_at": "2026-12-21",
       "is_new": true,
+      "prize_delta_usd": 2100.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:20Z"
+    },
+    {
+      "id": "c3608f003359b6",
+      "title": "checkpoint x lineage — unfinished business",
+      "platform": "Devpost",
+      "source": "devpost",
+      "url": "https://checkpoint-x-lineage.devpost.com/",
+      "prize": "$26K",
+      "prize_usd": 25563.0,
+      "prize_currency": "USD",
+      "prize_raw": "$<span data-currency-value>25,563</span>",
+      "start_date": "2026-12-21T00:00:00Z",
+      "end_date": "2026-12-27T23:59:00Z",
+      "days_remaining": 5,
+      "status": "ending_soon",
+      "challenge_type": "hackathon",
+      "category": "AI Agents & LLM Apps",
+      "ecosystem": "Web & Full-Stack",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "tags": [
+        "beginner friendly",
+        "devpost",
+        "hackathon",
+        "machine learning/ai",
+        "online",
+        "open ended"
+      ],
+      "description": "Checkpoint hackathon · Online · themes: Beginner Friendly, Machine Learning/AI, Open Ended.",
+      "organizer": "Checkpoint",
+      "difficulty": "Beginner",
+      "mode": "Online",
+      "participants_count": 93,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/192/666/datas/medium_square.png",
+      "first_seen_at": "2026-12-22",
+      "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "24112cbf0be16d",
@@ -1710,7 +1754,7 @@
       "prize_raw": "$<span data-currency-value>50</span>",
       "start_date": "2026-12-13T00:00:00Z",
       "end_date": "2026-12-27T23:59:00Z",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1731,15 +1775,15 @@
       "organizer": "NeuroAI Initiative",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 88,
+      "participants_count": 99,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/171/744/datas/medium_square.png",
       "first_seen_at": "2026-12-18",
-      "is_new": true,
+      "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8e70d97d2d380d",
@@ -1753,28 +1797,28 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-05T00:00:00Z",
       "end_date": "2026-12-27T23:59:00Z",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "status": "ending_soon",
       "challenge_type": "hackathon",
-      "category": "Game Dev, XR & Creative Tech",
+      "category": "AI Agents & LLM Apps",
       "ecosystem": "Web & Full-Stack",
       "languages": [
         "TypeScript",
         "Python"
       ],
       "tags": [
-        "ar/vr",
         "beginner friendly",
-        "design",
         "devpost",
         "hackathon",
-        "online"
+        "machine learning/ai",
+        "online",
+        "social good"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: AR/VR, Beginner Friendly, Design.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Machine Learning/AI, Social Good.",
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 251,
+      "participants_count": 263,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/856/datas/medium_square.png",
@@ -1782,7 +1826,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8a01a32e916954",
@@ -1796,7 +1840,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-20T00:00:00Z",
       "end_date": "2026-12-27T23:59:00Z",
-      "days_remaining": 6,
+      "days_remaining": 5,
       "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1817,7 +1861,7 @@
       "organizer": "GlobalInnovationLeague",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 185,
+      "participants_count": 202,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/879/datas/medium_square.png",
@@ -1825,7 +1869,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b27b2439c0a530",
@@ -1839,28 +1883,28 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-01T00:00:00Z",
       "end_date": "2026-12-28T23:59:00Z",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "status": "ending_soon",
       "challenge_type": "hackathon",
-      "category": "Game Dev, XR & Creative Tech",
+      "category": "AI Agents & LLM Apps",
       "ecosystem": "Web & Full-Stack",
       "languages": [
         "TypeScript",
         "Python"
       ],
       "tags": [
-        "ar/vr",
-        "design",
+        "beginner friendly",
         "devpost",
-        "education",
         "hackathon",
-        "online"
+        "machine learning/ai",
+        "online",
+        "social good"
       ],
-      "description": "GlobalInnovationLeague hackathon · Online · themes: AR/VR, Design, Education.",
+      "description": "GlobalInnovationLeague hackathon · Online · themes: Beginner Friendly, Machine Learning/AI, Social Good.",
       "organizer": "GlobalInnovationLeague",
-      "difficulty": "Intermediate",
+      "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 197,
+      "participants_count": 201,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/798/datas/medium_square.png",
@@ -1868,7 +1912,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "d0b01e8f19ad3e",
@@ -1882,8 +1926,8 @@
       "prize_raw": "$<span data-currency-value>500</span>",
       "start_date": "2026-12-08T00:00:00Z",
       "end_date": "2026-12-29T23:59:00Z",
-      "days_remaining": 8,
-      "status": "active",
+      "days_remaining": 7,
+      "status": "ending_soon",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
       "ecosystem": "Web & Full-Stack",
@@ -1903,7 +1947,7 @@
       "organizer": "LeapOn",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 523,
+      "participants_count": 561,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/116/897/datas/medium_square.png",
@@ -1911,7 +1955,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "0db753eb0fc332",
@@ -1925,7 +1969,7 @@
       "prize_raw": "$<span data-currency-value>335</span>",
       "start_date": "2026-12-20T00:00:00Z",
       "end_date": "2026-12-30T23:59:00Z",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Game Dev, XR & Creative Tech",
@@ -1946,7 +1990,7 @@
       "organizer": "Hyperlattice",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 74,
+      "participants_count": 91,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/001/987/datas/medium_square.png",
@@ -1954,7 +1998,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "1f9e4f38c068af",
@@ -1968,7 +2012,7 @@
       "prize_raw": "$<span data-currency-value>15,000</span>",
       "start_date": "2026-12-01T00:00:00Z",
       "end_date": "2026-12-31T23:59:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -1989,7 +2033,7 @@
       "organizer": "Zyrelyx",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 1217,
+      "participants_count": 1264,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
@@ -1997,7 +2041,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "a5c2098b07727b",
@@ -2011,7 +2055,7 @@
       "prize_raw": "$<span data-currency-value>5,000</span>",
       "start_date": "2026-12-08T00:00:00Z",
       "end_date": "2026-12-31T23:59:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2032,7 +2076,7 @@
       "organizer": "AI SKILLS LAB KIET",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 659,
+      "participants_count": 703,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
@@ -2040,7 +2084,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "e10c2efd2b7b66",
@@ -2054,7 +2098,7 @@
       "prize_raw": "$<span data-currency-value>1,000</span>",
       "start_date": "2026-12-08T00:00:00Z",
       "end_date": "2026-12-31T23:59:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2073,7 +2117,7 @@
       "organizer": "Cal Poly San Luis Obispo",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 66,
+      "participants_count": 74,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/131/548/datas/medium_square.png",
@@ -2081,7 +2125,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b75a6aff97ff1b",
@@ -2095,7 +2139,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-01T00:00:00Z",
       "end_date": "2026-12-31T23:59:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Security & AppSec",
@@ -2124,7 +2168,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "2516b665885a8d",
@@ -2138,7 +2182,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-11-29T00:00:00Z",
       "end_date": "2026-12-31T23:59:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -2160,7 +2204,7 @@
       "organizer": "elite coders",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 118,
+      "participants_count": 125,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/031/238/datas/medium_square.png",
@@ -2168,7 +2212,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "90c1611eb52a5b",
@@ -2182,7 +2226,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-08-23T00:00:00Z",
       "end_date": "2027-01-02T23:59:00Z",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -2203,7 +2247,7 @@
       "organizer": "Binnovative",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 524,
+      "participants_count": 537,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/163/349/datas/medium_square.jpg",
@@ -2211,7 +2255,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "dbdbe3baf3cbb4",
@@ -2225,7 +2269,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-19T00:00:00Z",
       "end_date": "2027-01-06T23:59:00Z",
-      "days_remaining": 16,
+      "days_remaining": 15,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -2246,7 +2290,7 @@
       "organizer": "CodeTheCure",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 149,
+      "participants_count": 155,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
@@ -2254,7 +2298,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8b6ab07836a4b4",
@@ -2268,7 +2312,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2026-12-15T13:00:00Z",
       "end_date": "2027-01-09T18:30:00Z",
-      "days_remaining": 19,
+      "days_remaining": 18,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -2310,7 +2354,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-10T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2331,7 +2375,7 @@
       "organizer": "Open Health AI Collective",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 96,
+      "participants_count": 109,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
@@ -2339,7 +2383,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "d8bad5850c5e50",
@@ -2353,7 +2397,7 @@
       "prize_raw": "$<span data-currency-value>10,000</span>",
       "start_date": "2026-11-11T00:00:00Z",
       "end_date": "2027-01-11T23:59:00Z",
-      "days_remaining": 21,
+      "days_remaining": 20,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2374,7 +2418,7 @@
       "organizer": "Cognizant",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 7700,
+      "participants_count": 8025,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
@@ -2382,7 +2426,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "667dbd8d91d954",
@@ -2396,7 +2440,7 @@
       "prize_raw": "$<span data-currency-value>25,000</span>",
       "start_date": "2026-11-17T00:00:00Z",
       "end_date": "2027-01-12T23:59:00Z",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2417,7 +2461,7 @@
       "organizer": "Cloud9",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 4762,
+      "participants_count": 5033,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
@@ -2425,7 +2469,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "94335e32730676",
@@ -2439,7 +2483,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-07-18T00:00:00Z",
       "end_date": "2027-01-14T23:59:00Z",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2460,7 +2504,7 @@
       "organizer": "Student Organization",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 563,
+      "participants_count": 566,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
@@ -2468,7 +2512,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "c2dee8387dd33b",
@@ -2482,7 +2526,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-07-16T00:00:00Z",
       "end_date": "2027-01-15T23:59:00Z",
-      "days_remaining": 25,
+      "days_remaining": 24,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2503,7 +2547,7 @@
       "organizer": "nill",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 1274,
+      "participants_count": 1283,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/909/585/datas/medium_square.png",
@@ -2511,48 +2555,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "fb833cf479b22d",
-      "title": "Syntax Hacks 2026",
-      "platform": "Devpost",
-      "source": "devpost",
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "prize": "$9.4K",
-      "prize_usd": 9420.0,
-      "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>9,420</span>",
-      "start_date": "2026-12-14T00:00:00Z",
-      "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
-      "status": "active",
-      "challenge_type": "hackathon",
-      "category": "Full-Stack & Web Apps",
-      "ecosystem": "Web & Full-Stack",
-      "languages": [
-        "TypeScript",
-        "Python"
-      ],
-      "tags": [
-        "devpost",
-        "hackathon",
-        "online",
-        "open ended"
-      ],
-      "description": "Syntax Hacks Team hackathon · Online · themes: Open Ended.",
-      "organizer": "Syntax Hacks Team",
-      "difficulty": "Intermediate",
-      "mode": "Online",
-      "participants_count": 810,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
-      "first_seen_at": "2026-12-15",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "54c6fe1258adc3",
@@ -2566,7 +2569,7 @@
       "prize_raw": "Cash Prizes & Hiring Opportunities",
       "start_date": "2026-11-07T13:30:00Z",
       "end_date": "2027-01-17T17:30:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2592,7 +2595,48 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
+    },
+    {
+      "id": "fb833cf479b22d",
+      "title": "Syntax Hacks 2026",
+      "platform": "Devpost",
+      "source": "devpost",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "prize": "$0",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "$<span data-currency-value>0</span>",
+      "start_date": "2026-12-14T00:00:00Z",
+      "end_date": "2027-01-17T23:59:00Z",
+      "days_remaining": 26,
+      "status": "active",
+      "challenge_type": "hackathon",
+      "category": "Full-Stack & Web Apps",
+      "ecosystem": "Web & Full-Stack",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "tags": [
+        "devpost",
+        "hackathon",
+        "online",
+        "open ended"
+      ],
+      "description": "Syntax Hacks Team hackathon · Online · themes: Open Ended.",
+      "organizer": "Syntax Hacks Team",
+      "difficulty": "Intermediate",
+      "mode": "Online",
+      "participants_count": 863,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
+      "first_seen_at": "2026-12-15",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "654f9deaf7dce3",
@@ -2600,13 +2644,13 @@
       "platform": "Devpost",
       "source": "devpost",
       "url": "https://cosmohacks.devpost.com/",
-      "prize": "$700",
-      "prize_usd": 700.0,
+      "prize": "$1.7K",
+      "prize_usd": 1700.0,
       "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>700</span>",
+      "prize_raw": "$<span data-currency-value>1,700</span>",
       "start_date": "2026-12-19T00:00:00Z",
       "end_date": "2027-01-18T23:59:00Z",
-      "days_remaining": 28,
+      "days_remaining": 27,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -2627,15 +2671,15 @@
       "organizer": "Cosmo Hacks",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 3786,
+      "participants_count": 3924,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/321/162/datas/medium_square.png",
       "first_seen_at": "2026-11-01",
       "is_new": false,
-      "prize_delta_usd": 0.0,
+      "prize_delta_usd": 1000.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "f50e6058a29650",
@@ -2649,7 +2693,7 @@
       "prize_raw": "$<span data-currency-value>30,000</span>",
       "start_date": "2026-12-01T00:00:00Z",
       "end_date": "2027-01-25T23:59:00Z",
-      "days_remaining": 35,
+      "days_remaining": 34,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2670,7 +2714,7 @@
       "organizer": "Twilio",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 6271,
+      "participants_count": 6804,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
@@ -2678,7 +2722,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "dace4f08c558a7",
@@ -2692,7 +2736,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-11-15T00:00:00Z",
       "end_date": "2027-01-25T23:59:00Z",
-      "days_remaining": 35,
+      "days_remaining": 34,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -2713,7 +2757,7 @@
       "organizer": "VidOpt LLC",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 95,
+      "participants_count": 102,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/928/718/datas/medium_square.png",
@@ -2721,7 +2765,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "157b6799aa0d98",
@@ -2735,7 +2779,7 @@
       "prize_raw": "₹ <span data-currency-value>1,000</span>",
       "start_date": "2026-11-29T00:00:00Z",
       "end_date": "2027-01-31T23:59:00Z",
-      "days_remaining": 41,
+      "days_remaining": 40,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2756,7 +2800,7 @@
       "organizer": "Mulearn MBCCET ",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 140,
+      "participants_count": 147,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/734/193/datas/medium_square.jpg",
@@ -2764,7 +2808,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "bc3c472cdfbbc2",
@@ -2772,13 +2816,13 @@
       "platform": "Devpost",
       "source": "devpost",
       "url": "https://pico-space-program.devpost.com/",
-      "prize": "$65K",
-      "prize_usd": 65000.0,
+      "prize": "$66K",
+      "prize_usd": 66000.0,
       "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>65,000</span>",
+      "prize_raw": "$<span data-currency-value>66,000</span>",
       "start_date": "2026-11-18T00:00:00Z",
       "end_date": "2027-02-01T23:59:00Z",
-      "days_remaining": 42,
+      "days_remaining": 41,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2799,7 +2843,7 @@
       "organizer": "XR Bootcamp",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 1529,
+      "participants_count": 1666,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
@@ -2807,7 +2851,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "ff24bb815c8f0e",
@@ -2821,7 +2865,7 @@
       "prize_raw": "$<span data-currency-value>3,000</span>",
       "start_date": "2026-11-03T00:00:00Z",
       "end_date": "2027-02-01T23:59:00Z",
-      "days_remaining": 42,
+      "days_remaining": 41,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -2842,7 +2886,7 @@
       "organizer": "BranchOut!",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 402,
+      "participants_count": 414,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/705/871/datas/medium_square.jpg",
@@ -2850,7 +2894,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "9984ec21aebbaf",
@@ -2864,7 +2908,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-12-04T00:00:00Z",
       "end_date": "2027-02-12T23:59:00Z",
-      "days_remaining": 53,
+      "days_remaining": 52,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -2885,7 +2929,7 @@
       "organizer": "Innovation Hacks",
       "difficulty": "Intermediate",
       "mode": "Online",
-      "participants_count": 76,
+      "participants_count": 81,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/079/626/datas/medium_square.png",
@@ -2893,7 +2937,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "fcf5e2f35fa1ef",
@@ -2907,7 +2951,7 @@
       "prize_raw": "Cash Prizes & Hiring Opportunities",
       "start_date": "2026-12-16T12:30:00Z",
       "end_date": "2027-02-14T18:29:00Z",
-      "days_remaining": 55,
+      "days_remaining": 54,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -2933,7 +2977,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "c324d15606171b",
@@ -2947,7 +2991,7 @@
       "prize_raw": "$<span data-currency-value>0</span>",
       "start_date": "2026-11-15T00:00:00Z",
       "end_date": "2027-02-15T23:59:00Z",
-      "days_remaining": 56,
+      "days_remaining": 55,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "Data Engineering & Databases",
@@ -2968,7 +3012,7 @@
       "organizer": "Teens in AI",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 529,
+      "participants_count": 552,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/903/863/datas/medium_square.jpg",
@@ -2976,7 +3020,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "f7539007836c2c",
@@ -2990,7 +3034,7 @@
       "prize_raw": "$<span data-currency-value>50,000</span>",
       "start_date": "2026-12-18T00:00:00Z",
       "end_date": "2027-03-11T23:59:00Z",
-      "days_remaining": 80,
+      "days_remaining": 79,
       "status": "active",
       "challenge_type": "hackathon",
       "category": "AI Agents & LLM Apps",
@@ -3011,7 +3055,7 @@
       "organizer": "nebius",
       "difficulty": "Beginner",
       "mode": "Online",
-      "participants_count": 683,
+      "participants_count": 874,
       "submissions_count": null,
       "repo_url": null,
       "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
@@ -3019,50 +3063,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "44369575352881",
-      "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
-      "platform": "Devpost",
-      "source": "devpost",
-      "url": "https://phystech2027.devpost.com/",
-      "prize": "$0",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "$<span data-currency-value>0</span>",
-      "start_date": "2026-11-04T00:00:00Z",
-      "end_date": "2027-06-26T23:59:00Z",
-      "days_remaining": 187,
-      "status": "active",
-      "challenge_type": "hackathon",
-      "category": "Full-Stack & Web Apps",
-      "ecosystem": "Web & Full-Stack",
-      "languages": [
-        "TypeScript",
-        "Python"
-      ],
-      "tags": [
-        "beginner friendly",
-        "devpost",
-        "hackathon",
-        "health",
-        "online",
-        "open ended"
-      ],
-      "description": "Binnovative hackathon · Online · themes: Beginner Friendly, Health, Open Ended.",
-      "organizer": "Binnovative",
-      "difficulty": "Beginner",
-      "mode": "Online",
-      "participants_count": 65,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/274/datas/medium_square.png",
-      "first_seen_at": "2026-12-02",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "01c0b134d2db05",
@@ -3076,7 +3077,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2026-12-26T01:00:00Z",
       "end_date": "2026-12-27T01:00:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -3119,7 +3120,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2026-12-29T03:30:00Z",
       "end_date": "2026-12-30T15:30:00Z",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3159,7 +3160,7 @@
       "prize_raw": "Cash Prizes & Hiring Opportunities",
       "start_date": "2026-12-23T04:30:00Z",
       "end_date": "2026-12-31T18:29:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3185,7 +3186,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "f9b7255fb71445",
@@ -3197,9 +3198,9 @@
       "prize_usd": 0.0,
       "prize_currency": "USD",
       "prize_raw": "Cash Prizes & Hiring Opportunities",
-      "start_date": "2026-12-23T04:30:00Z",
+      "start_date": "2026-12-23T12:30:00Z",
       "end_date": "2026-12-31T18:29:00Z",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3225,7 +3226,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "061b23753dda47",
@@ -3239,7 +3240,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-06T03:00:00Z",
       "end_date": "2027-01-07T10:15:00Z",
-      "days_remaining": 16,
+      "days_remaining": 15,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3268,6 +3269,47 @@
       "scraped_at": "2026-12-20T11:51:13Z"
     },
     {
+      "id": "2ede7a1c08aa0a",
+      "title": "BrébeufHx 10.0",
+      "platform": "MLH",
+      "source": "mlh",
+      "url": "https://brebeufhackathon.com/",
+      "prize": "MLH & Sponsor Prizes",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "MLH & Sponsor Prizes",
+      "start_date": "2027-01-08T00:00:00Z",
+      "end_date": "2027-01-09T23:59:00Z",
+      "days_remaining": 18,
+      "status": "upcoming",
+      "challenge_type": "hackathon",
+      "category": "Full-Stack & Web Apps",
+      "ecosystem": "Web & Full-Stack",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "tags": [
+        "beginner",
+        "hackathon",
+        "in-person",
+        "mlh"
+      ],
+      "description": "Official Major League Hacking (2027 Season) hackathon · Montreal, Quebec, CA (In-Person).",
+      "organizer": "Major League Hacking",
+      "difficulty": "Intermediate",
+      "mode": "In-Person",
+      "participants_count": null,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": null,
+      "first_seen_at": "2026-12-22",
+      "is_new": true,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:19Z"
+    },
+    {
       "id": "13c05f71db3065",
       "title": "DeFy'27",
       "platform": "MLH",
@@ -3279,7 +3321,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-09T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3305,7 +3347,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "54112d81024951",
@@ -3319,7 +3361,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-09T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3345,7 +3387,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "0126142934334f",
@@ -3359,7 +3401,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-08T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -3386,7 +3428,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "5686769fefbfb8",
@@ -3400,7 +3442,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-09T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -3427,7 +3469,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "04d6261dfad0b1",
@@ -3441,7 +3483,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-08T00:00:00Z",
       "end_date": "2027-01-10T23:59:00Z",
-      "days_remaining": 20,
+      "days_remaining": 19,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3468,7 +3510,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "42af95afcbd13b",
@@ -3482,7 +3524,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-15T03:30:00Z",
       "end_date": "2027-01-16T09:30:00Z",
-      "days_remaining": 25,
+      "days_remaining": 24,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -3529,7 +3571,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-16T03:30:00Z",
       "end_date": "2027-01-17T09:00:00Z",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3569,7 +3611,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-16T05:30:00Z",
       "end_date": "2027-01-17T05:30:00Z",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3609,7 +3651,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-15T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3637,7 +3679,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "1afe14dca175da",
@@ -3651,7 +3693,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-16T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3677,7 +3719,53 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
+    },
+    {
+      "id": "863c7f3fe1b684",
+      "title": "DragonHacks",
+      "platform": "MLH",
+      "source": "mlh",
+      "url": "https://dragonhacks.xyz/",
+      "prize": "MLH & Sponsor Prizes",
+      "prize_usd": 0.0,
+      "prize_currency": "USD",
+      "prize_raw": "MLH & Sponsor Prizes",
+      "start_date": "2027-01-16T00:00:00Z",
+      "end_date": "2027-01-17T23:59:00Z",
+      "days_remaining": 26,
+      "status": "upcoming",
+      "challenge_type": "hackathon",
+      "category": "Open Source & Core Systems",
+      "ecosystem": "Systems & Native",
+      "languages": [
+        "Rust",
+        "C / C++"
+      ],
+      "tags": [
+        "+2",
+        ": healthcare",
+        "ai",
+        "beginner",
+        "cybersecurity",
+        "hackathon",
+        "hardware",
+        "in-person",
+        "mlh"
+      ],
+      "description": "Official Major League Hacking (2027 Season) hackathon · Philadelphia, Pennsylvania, US (In-Person).",
+      "organizer": "Major League Hacking",
+      "difficulty": "Intermediate",
+      "mode": "In-Person",
+      "participants_count": null,
+      "submissions_count": null,
+      "repo_url": null,
+      "logo_url": null,
+      "first_seen_at": "2026-12-22",
+      "is_new": true,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "32c167bd96293f",
@@ -3691,7 +3779,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-16T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3718,7 +3806,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "c990d0f550f8e5",
@@ -3732,7 +3820,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-16T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3758,7 +3846,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "8793fb970902d5",
@@ -3772,7 +3860,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-16T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3798,7 +3886,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "a305668354335b",
@@ -3812,7 +3900,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-16T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3839,7 +3927,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "64a5963451940a",
@@ -3853,7 +3941,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-15T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3879,7 +3967,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "5a05f69e6f8d27",
@@ -3893,7 +3981,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-15T00:00:00Z",
       "end_date": "2027-01-17T23:59:00Z",
-      "days_remaining": 27,
+      "days_remaining": 26,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3919,7 +4007,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "715f4169ceae3b",
@@ -3933,7 +4021,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-09T18:30:00Z",
       "end_date": "2027-01-19T18:30:00Z",
-      "days_remaining": 29,
+      "days_remaining": 28,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -3973,7 +4061,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-24T04:30:00Z",
       "end_date": "2027-01-24T11:30:00Z",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4013,7 +4101,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-22T04:30:00Z",
       "end_date": "2027-01-24T06:30:00Z",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4053,7 +4141,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-24T03:30:00Z",
       "end_date": "2027-01-24T11:30:00Z",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4093,7 +4181,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-22T12:30:00Z",
       "end_date": "2027-01-24T00:30:00Z",
-      "days_remaining": 33,
+      "days_remaining": 32,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4133,7 +4221,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-22T00:00:00Z",
       "end_date": "2027-01-24T23:59:00Z",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4159,7 +4247,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "50575fa851aa65",
@@ -4173,7 +4261,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-22T00:00:00Z",
       "end_date": "2027-01-24T23:59:00Z",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4199,7 +4287,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "975f56b10917ac",
@@ -4213,7 +4301,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-22T00:00:00Z",
       "end_date": "2027-01-24T23:59:00Z",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4239,7 +4327,7 @@
       "is_new": true,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "e39ff9b204fd8a",
@@ -4253,7 +4341,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-22T00:00:00Z",
       "end_date": "2027-01-24T23:59:00Z",
-      "days_remaining": 34,
+      "days_remaining": 33,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -4284,7 +4372,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "3a7215fc886082",
@@ -4298,7 +4386,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-29T04:30:00Z",
       "end_date": "2027-01-30T04:30:00Z",
-      "days_remaining": 39,
+      "days_remaining": 38,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4344,7 +4432,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-29T18:29:00Z",
       "end_date": "2027-01-30T15:30:00Z",
-      "days_remaining": 40,
+      "days_remaining": 39,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -4387,27 +4475,21 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-01-30T05:30:00Z",
       "end_date": "2027-01-31T04:00:00Z",
-      "days_remaining": 40,
+      "days_remaining": 39,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
       "ecosystem": "Web & Full-Stack",
       "languages": [
         "TypeScript",
-        "Python",
-        "Rust",
-        "C / C++"
+        "Python"
       ],
       "tags": [
-        "ai",
-        "beginner",
         "devfolio",
         "hackathon",
-        "hardware",
-        "in-person",
-        "mlh"
+        "in-person"
       ],
-      "description": "Official Major League Hacking (2027 Season) hackathon · Patiala, Punjab, IN (In-Person).",
+      "description": "Devfolio builder hackathon (In-Person).",
       "organizer": "Devfolio",
       "difficulty": "Intermediate",
       "mode": "In-Person",
@@ -4433,7 +4515,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-29T00:00:00Z",
       "end_date": "2027-01-31T23:59:00Z",
-      "days_remaining": 41,
+      "days_remaining": 40,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4461,7 +4543,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "91c1045e90908c",
@@ -4475,7 +4557,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-29T00:00:00Z",
       "end_date": "2027-01-31T23:59:00Z",
-      "days_remaining": 41,
+      "days_remaining": 40,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4501,7 +4583,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "bfa227248b5e02",
@@ -4515,7 +4597,7 @@
       "prize_raw": "MLH & Sponsor Prizes",
       "start_date": "2027-01-29T00:00:00Z",
       "end_date": "2027-01-31T23:59:00Z",
-      "days_remaining": 41,
+      "days_remaining": 40,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Open Source & Core Systems",
@@ -4542,49 +4624,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
-    },
-    {
-      "id": "b754cdcc14d4e1",
-      "title": "RoseHack",
-      "platform": "MLH",
-      "source": "mlh",
-      "url": "https://rosehackucr.com/",
-      "prize": "MLH & Sponsor Prizes",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "MLH & Sponsor Prizes",
-      "start_date": "2027-01-30T00:00:00Z",
-      "end_date": "2027-01-31T23:59:00Z",
-      "days_remaining": 41,
-      "status": "upcoming",
-      "challenge_type": "hackathon",
-      "category": "Full-Stack & Web Apps",
-      "ecosystem": "Web & Full-Stack",
-      "languages": [
-        "TypeScript",
-        "Python"
-      ],
-      "tags": [
-        "beginner",
-        "diversity",
-        "hackathon",
-        "in-person",
-        "mlh"
-      ],
-      "description": "Official Major League Hacking (2027 Season) hackathon · Riverside, California, US (In-Person).",
-      "organizer": "Major League Hacking",
-      "difficulty": "Intermediate",
-      "mode": "In-Person",
-      "participants_count": null,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": null,
-      "first_seen_at": "2026-12-17",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "50b1af07d3141f",
@@ -4598,7 +4638,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-02-04T05:00:00Z",
       "end_date": "2027-02-05T05:00:00Z",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Fintech & Enterprise Systems",
@@ -4681,7 +4721,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-02-13T11:30:00Z",
       "end_date": "2027-02-14T11:30:00Z",
-      "days_remaining": 54,
+      "days_remaining": 53,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4721,7 +4761,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-02-13T02:30:00Z",
       "end_date": "2027-02-14T00:30:00Z",
-      "days_remaining": 54,
+      "days_remaining": 53,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4763,7 +4803,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-02-27T04:30:00Z",
       "end_date": "2027-02-28T04:30:00Z",
-      "days_remaining": 68,
+      "days_remaining": 67,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4803,7 +4843,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-03-05T06:30:00Z",
       "end_date": "2027-03-07T07:00:00Z",
-      "days_remaining": 75,
+      "days_remaining": 74,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4843,7 +4883,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-03-27T03:30:00Z",
       "end_date": "2027-03-28T03:30:00Z",
-      "days_remaining": 96,
+      "days_remaining": 95,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4883,7 +4923,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-04-02T18:30:00Z",
       "end_date": "2027-04-04T18:29:00Z",
-      "days_remaining": 104,
+      "days_remaining": 103,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4923,7 +4963,7 @@
       "prize_raw": "Sponsor Bounties & Tracks",
       "start_date": "2027-04-30T06:30:00Z",
       "end_date": "2027-05-01T18:29:00Z",
-      "days_remaining": 131,
+      "days_remaining": 130,
       "status": "upcoming",
       "challenge_type": "hackathon",
       "category": "Full-Stack & Web Apps",
@@ -4952,49 +4992,6 @@
       "scraped_at": "2026-12-20T11:51:13Z"
     },
     {
-      "id": "532356480d2166",
-      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "platform": "Codeforces",
-      "source": "codeforces",
-      "url": "https://codeforces.com/contests/2291",
-      "prize": "Rated Global Leaderboard",
-      "prize_usd": 0.0,
-      "prize_currency": "USD",
-      "prize_raw": "Rated Global Leaderboard",
-      "start_date": "2026-12-08T11:00:00Z",
-      "end_date": "2026-12-22T11:00:00Z",
-      "days_remaining": 0,
-      "status": "ending_soon",
-      "challenge_type": "coding_contest",
-      "category": "Algorithms & Competitive Coding",
-      "ecosystem": "Cross-Stack / General",
-      "languages": [
-        "C / C++",
-        "Python",
-        "Java",
-        "Rust"
-      ],
-      "tags": [
-        "algorithms",
-        "codeforces",
-        "competitive-programming",
-        "ioi"
-      ],
-      "description": "Codeforces rated IOI algorithmic programming round (336.0h window).",
-      "organizer": "Codeforces",
-      "difficulty": "Advanced",
-      "mode": "Online",
-      "participants_count": null,
-      "submissions_count": null,
-      "repo_url": null,
-      "logo_url": null,
-      "first_seen_at": "2026-11-21",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
       "id": "896936adf72160",
       "title": "Codeforces Round 1142 (Div. 1)",
       "platform": "Codeforces",
@@ -5006,7 +5003,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2026-12-22T14:35:00Z",
       "end_date": "2026-12-22T17:35:00Z",
-      "days_remaining": 1,
+      "days_remaining": 0,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5035,7 +5032,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "db868f4a729960",
@@ -5049,7 +5046,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2026-12-24T14:35:00Z",
       "end_date": "2026-12-24T17:05:00Z",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5078,7 +5075,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "ae14dd634f7748",
@@ -5092,7 +5089,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2026-12-26T14:35:00Z",
       "end_date": "2026-12-26T16:35:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5121,7 +5118,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "f0a77b4fc0a12c",
@@ -5135,7 +5132,7 @@
       "prize_raw": "LeetCoins & Global Rating",
       "start_date": "2026-12-27T02:30:00Z",
       "end_date": "2026-12-27T04:00:00Z",
-      "days_remaining": 5,
+      "days_remaining": 4,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5164,7 +5161,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "c10c2640ff8f60",
@@ -5178,7 +5175,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2026-12-29T14:35:00Z",
       "end_date": "2026-12-29T17:35:00Z",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5207,7 +5204,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "ca7e9266504d0a",
@@ -5221,7 +5218,7 @@
       "prize_raw": "LeetCoins & Global Rating",
       "start_date": "2027-01-02T14:30:00Z",
       "end_date": "2027-01-02T16:00:00Z",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5250,7 +5247,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "c0d9083f0457de",
@@ -5264,7 +5261,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2027-01-05T14:35:00Z",
       "end_date": "2027-01-05T17:35:00Z",
-      "days_remaining": 15,
+      "days_remaining": 14,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5293,7 +5290,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "c62006eccd8bd7",
@@ -5307,7 +5304,7 @@
       "prize_raw": "Rated Global Leaderboard",
       "start_date": "2027-01-07T14:35:00Z",
       "end_date": "2027-01-07T16:35:00Z",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "status": "upcoming",
       "challenge_type": "coding_contest",
       "category": "Algorithms & Competitive Coding",
@@ -5336,7 +5333,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:19Z"
     },
     {
       "id": "fd55f9919a157f",
@@ -5378,7 +5375,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "99f8950d0c2b83",
@@ -5420,7 +5417,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "6a5cb3171215c7",
@@ -5462,7 +5459,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "6037d0fa89a0a3",
@@ -5504,7 +5501,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "5998edb18ad5bf",
@@ -5546,7 +5543,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "76fa742ed7a386",
@@ -5587,7 +5584,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "1f3bbea4dff2dd",
@@ -5629,7 +5626,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "76e85934a5fc2c",
@@ -5671,7 +5668,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8c8b6d744edd94",
@@ -5713,7 +5710,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "28fa8a822436d9",
@@ -5755,7 +5752,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "2b7ab7e43140dc",
@@ -5802,7 +5799,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "faef9e58017ca4",
@@ -5844,7 +5841,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "8c47e41140b0f4",
@@ -5886,7 +5883,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "80f39616ed7531",
@@ -5928,7 +5925,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "11f9fcd0d1d281",
@@ -5970,7 +5967,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "88256be47b8407",
@@ -6011,7 +6008,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "cb76ce23660442",
@@ -6058,7 +6055,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "d9e0b4b467c2dd",
@@ -6105,7 +6102,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "1cb5e47647392f",
@@ -6147,7 +6144,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "a42afd545819e2",
@@ -6189,54 +6186,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
-    },
-    {
-      "id": "1f00fb932cf559",
-      "title": "[ClankerNation/OpenAgents] [ Bounty $6k ] [ Solidity ] Fix unchecked return value on ERC20 transfer in TaskRouter completeTask",
-      "platform": "GitHub Bounties",
-      "source": "github_bounties",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/103",
-      "prize": "$6.7K",
-      "prize_usd": 6700.0,
-      "prize_currency": "USD",
-      "prize_raw": "6700.0",
-      "start_date": "2026-05-16T08:57:21Z",
-      "end_date": null,
-      "days_remaining": null,
-      "status": "ongoing",
-      "challenge_type": "oss_bounty",
-      "category": "Open Source & Core Systems",
-      "ecosystem": "Open Source / GitHub",
-      "languages": [
-        "TypeScript",
-        "Python",
-        "Rust"
-      ],
-      "tags": [
-        "autonomus agents only",
-        "bounty",
-        "clankernation",
-        "github",
-        "good first issue",
-        "help wanted",
-        "high-value",
-        "open-source",
-        "💎 bounty"
-      ],
-      "description": "The completeTask function in contracts/TaskRouter.sol calls token.transfer(agent, payout) without checking the return value. Non-reverting ERC20s (like USDT) return false on failure, so the payout silently fails while the task is marked complete. Fix - Use SafeERC20's safeTransfer from OpenZeppelin - Apply to all token transfers in the contract: completeTask , cancelTask , and withdrawFees - Add a",
-      "organizer": "ClankerNation",
-      "difficulty": "Expert",
-      "mode": "Online",
-      "participants_count": null,
-      "submissions_count": 2,
-      "repo_url": "https://github.com/ClankerNation/OpenAgents",
-      "logo_url": "https://avatars.githubusercontent.com/in/3731600?v=4",
-      "first_seen_at": "2026-12-15",
-      "is_new": false,
-      "prize_delta_usd": 0.0,
-      "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "9a0e30e08c7d3f",
@@ -6278,7 +6228,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b091816d08a326",
@@ -6320,7 +6270,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "f55e86a0eaccc0",
@@ -6361,7 +6311,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "d18a43b2c6ff9b",
@@ -6403,7 +6353,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "2f420fa2ccf5a2",
@@ -6444,7 +6394,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "e46d902b133979",
@@ -6485,7 +6435,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "9d60de2f8726aa",
@@ -6527,7 +6477,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "47b77aed27d190",
@@ -6569,7 +6519,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "092b9d3ed22f0a",
@@ -6616,7 +6566,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "aaf0ed05474d0c",
@@ -6658,7 +6608,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "f47e1483297c8e",
@@ -6699,7 +6649,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b629bbcac97ef0",
@@ -6741,7 +6691,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "6599209be347b2",
@@ -6783,7 +6733,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "6fc68aec766318",
@@ -6825,7 +6775,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "0a08e1fa0346b7",
@@ -6867,7 +6817,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "9388f87f9dbcd4",
@@ -6908,7 +6858,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "7ace6a967513ed",
@@ -6949,7 +6899,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "40d8966706808e",
@@ -6991,7 +6941,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "93502abf4212b7",
@@ -7038,7 +6988,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "3e9cf2b738fa4f",
@@ -7085,7 +7035,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "235a4d15916aff",
@@ -7127,7 +7077,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "769e064e9f975a",
@@ -7169,7 +7119,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "479987fed16c53",
@@ -7211,7 +7161,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "36b5e2469975a2",
@@ -7253,7 +7203,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "cb755231a05277",
@@ -7295,7 +7245,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "787f26523c39b1",
@@ -7336,7 +7286,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b7d9254c814218",
@@ -7377,7 +7327,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "0d5b31afe651df",
@@ -7419,7 +7369,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "6d13b6daecc54c",
@@ -7460,7 +7410,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "e2490b70c982c8",
@@ -7502,7 +7452,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "e6087d04d1e13a",
@@ -7544,7 +7494,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "b238bc0f2abe7e",
@@ -7586,7 +7536,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "47ea837fe2af03",
@@ -7627,7 +7577,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "5d0173acc6285c",
@@ -7673,7 +7623,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "079f4207601d58",
@@ -7718,7 +7668,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "0fb6ad788c3ccd",
@@ -7764,7 +7714,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "3770c9a8c1761f",
@@ -7809,7 +7759,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "f43d2380075eee",
@@ -7854,7 +7804,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "b67feaa1b0a03f",
@@ -7900,7 +7850,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "0fab1b9d964d36",
@@ -7942,7 +7892,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "8286899d0c7930",
@@ -7984,7 +7934,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "7bfbc7845dc125",
@@ -8027,7 +7977,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "a77761b764cc97",
@@ -8070,7 +8020,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "0b698b6dd26784",
@@ -8113,7 +8063,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "37689b53fbb685",
@@ -8156,7 +8106,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "a0f646658a6186",
@@ -8199,7 +8149,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "0392a846b45dd4",
@@ -8245,7 +8195,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "4c15df2f24ae28",
@@ -8291,7 +8241,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "13028aef40e83e",
@@ -8332,7 +8282,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "eb0b629a45f064",
@@ -8373,7 +8323,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "b7b48df577a16f",
@@ -8415,7 +8365,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "72f29d603325b8",
@@ -8458,7 +8408,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "46172a23021d73",
@@ -8501,7 +8451,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "b61918dade6989",
@@ -8544,7 +8494,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "36a2b148cab435",
@@ -8587,7 +8537,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "9ad78e61df7fcc",
@@ -8629,7 +8579,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "dcbde44252af7a",
@@ -8675,7 +8625,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "f7cfcb18aa897f",
@@ -8721,7 +8671,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "9963a68cb1b90b",
@@ -8766,7 +8716,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "c9e530f0e3ec70",
@@ -8809,7 +8759,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "30dda5a4f5b6d4",
@@ -8855,7 +8805,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "6378c0bf7145e5",
@@ -8896,7 +8846,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "31a9c8aadf2951",
@@ -8939,7 +8889,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "064a023cd59007",
@@ -8982,7 +8932,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "8b4bed6eba362e",
@@ -9025,7 +8975,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "ffb7764ccaee06",
@@ -9068,7 +9018,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "43b01b6c61c07a",
@@ -9111,7 +9061,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "3178391e60f9e0",
@@ -9154,7 +9104,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "9c64db536ef7d8",
@@ -9197,7 +9147,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "c30a97cf65f216",
@@ -9240,7 +9190,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "44b1ec7317340a",
@@ -9281,7 +9231,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "19486e7e820e65",
@@ -9317,14 +9267,14 @@
       "difficulty": "Beginner",
       "mode": "Online",
       "participants_count": null,
-      "submissions_count": 59,
+      "submissions_count": 57,
       "repo_url": "https://github.com/javelin-anticheat/py-workedtask",
       "logo_url": "https://avatars.githubusercontent.com/u/191588514?v=4",
       "first_seen_at": "2026-10-23",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "62dcb02b076264",
@@ -9367,7 +9317,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "1f8a86f56bf54a",
@@ -9402,14 +9352,58 @@
       "difficulty": "Beginner",
       "mode": "Online",
       "participants_count": null,
-      "submissions_count": 142,
+      "submissions_count": 144,
       "repo_url": "https://github.com/arakoodev/EdgeChains",
       "logo_url": "https://avatars.githubusercontent.com/u/76883?v=4",
       "first_seen_at": "2026-10-17",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
+    },
+    {
+      "id": "99c71e2a7ae360",
+      "title": "[Bu1ldTh3Futur3/bounty-hunter-test] Fix formatCurrency and parseCurrency bugs",
+      "platform": "GitHub Bounties",
+      "source": "github_bounties",
+      "url": "https://github.com/Bu1ldTh3Futur3/bounty-hunter-test/issues/1",
+      "prize": "$50",
+      "prize_usd": 50.0,
+      "prize_currency": "USD",
+      "prize_raw": "50.0",
+      "start_date": "2026-03-30T00:40:03Z",
+      "end_date": null,
+      "days_remaining": null,
+      "status": "ongoing",
+      "challenge_type": "oss_bounty",
+      "category": "Open Source & Core Systems",
+      "ecosystem": "Open Source / GitHub",
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Rust"
+      ],
+      "tags": [
+        "$50",
+        "bounty",
+        "bu1ldth3futur3",
+        "github",
+        "open-source",
+        "💎 bounty"
+      ],
+      "description": "Bugs 1. formatCurrency doesn't handle negative numbers — formatCurrency(-50) should return \"$-50.00\" but currently doesn't format correctly 2. formatCurrency doesn't always show 2 decimal places — formatCurrency(100) returns \"$100\" instead of \"$100.00\" 3. parseCurrency only strips $ symbol — doesn't handle € or £ symbols Acceptance Criteria - formatCurrency(-50) returns a properly formatted negat",
+      "organizer": "Bu1ldTh3Futur3",
+      "difficulty": "Beginner",
+      "mode": "Online",
+      "participants_count": null,
+      "submissions_count": 66,
+      "repo_url": "https://github.com/Bu1ldTh3Futur3/bounty-hunter-test",
+      "logo_url": "https://avatars.githubusercontent.com/u/264022717?v=4",
+      "first_seen_at": "2026-11-02",
+      "is_new": false,
+      "prize_delta_usd": 0.0,
+      "days_shift": 0,
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "cd289738299e16",
@@ -9443,14 +9437,14 @@
       "difficulty": "Beginner",
       "mode": "Online",
       "participants_count": null,
-      "submissions_count": 33,
+      "submissions_count": 34,
       "repo_url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify",
       "logo_url": "https://avatars.githubusercontent.com/u/360622533?v=4",
       "first_seen_at": "2026-11-24",
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "6f85da45a3ceec",
@@ -9490,7 +9484,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:43Z"
+      "scraped_at": "2026-12-22T13:44:21Z"
     },
     {
       "id": "76ad1ee9846dfc",
@@ -9532,7 +9526,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:40Z"
+      "scraped_at": "2026-12-22T13:44:20Z"
     },
     {
       "id": "cbc6750177ccc8",
@@ -9576,7 +9570,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "e9f86919f580bf",
@@ -9620,7 +9614,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "bce254a15ac08e",
@@ -9665,7 +9659,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "e6b6c1754c9589",
@@ -9709,7 +9703,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "299a8839833040",
@@ -9752,7 +9746,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "04f6549af7ee66",
@@ -9798,7 +9792,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "98247dbb97c549",
@@ -9841,7 +9835,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "ed2953414c2052",
@@ -9886,7 +9880,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     },
     {
       "id": "7ab4ba017f7c5a",
@@ -9931,7 +9925,7 @@
       "is_new": false,
       "prize_delta_usd": 0.0,
       "days_shift": 0,
-      "scraped_at": "2026-12-21T14:41:39Z"
+      "scraped_at": "2026-12-22T13:44:18Z"
     }
   ]
 }
